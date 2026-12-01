@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Johan Bonifacio | Desarrollador de Software</title>
+  <meta name="description" content="Portafolio de Johan Bonifacio, desarrollador de software. Proyectos fullstack con C#, .NET, TypeScript, SQL, testing y CI.">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Johan Bonifacio | Desarrollador de Software">
+  <meta property="og:description" content="Proyectos fullstack con C#, .NET, TypeScript, SQL, testing y CI.">
+  <meta property="og:url" content="https://johanbonifacio15.github.io/portafolio/">
+  <meta property="og:image" content="https://johanbonifacio15.github.io/portafolio/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Johan Bonifacio, desarrollador de software: C#, .NET, TypeScript, SQL, Testing y CI">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Fuente Inter de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- CSS del proyecto -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- JS del proyecto -->
+  <script src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Principal">
+      <a href="#inicio" class="logo" aria-label="Ir al inicio">JB</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#stack">Stack</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+
+      <button class="tema-toggle" id="tema-toggle" type="button" aria-label="Cambiar tema">
+        <svg class="icono-luna" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="icono-sol" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"/>
+          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="inicio">
+      <div class="hero">
+
+        <div class="hero-texto">
+          <p class="disponible">Disponible para pasantía o empleo</p>
+          <h1>Hola, soy <span class="nombre">Johan Bonifacio</span></h1>
+          <p class="rol">Desarrollador de software · <span id="rol-escritura">C# · .NET · TypeScript · SQL</span></p>
+          <p>
+            Estudiante del Tecnólogo en Desarrollo de Software en el ITLA,
+            apasionado por construir aplicaciones completas, desde la base de
+            datos y la API hasta la interfaz, y por entender cómo funciona cada
+            pieza por dentro.
+          </p>
+          <p>
+            Busco una pasantía o una oportunidad laboral donde pueda aportar lo
+            que he aprendido, crecer junto a un equipo real y seguir
+            desarrollándome como desarrollador. Tengo muchas ganas de aprender y
+            no le temo a los retos.
+          </p>
+          <div class="acciones">
+            <a href="#proyectos">Ver proyectos</a>
+            <a href="https://github.com/johanbonifacio15" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+
+        <img class="hero-foto" src="assets/foto.jpg" width="240" height="240">
+
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="revelar">
+      <h2>Sobre mí</h2>
+
+      <div class="sobre-mi-contenido">
+        <div class="sobre-mi-texto">
+        <p>
+            Construyo aplicaciones completas y procuro entender cada pieza por
+            dentro, desde la base de datos y la API hasta la interfaz.
+        </p>
+        <p>
+            Me interesa seguir aprendiendo, trabajar en equipo y aportar en
+            proyectos reales, y estoy abierto a nuevas oportunidades para crecer
+            como desarrollador.
+        </p>
+        </div>
+        <dl class="datos">
+          <div class="dato">
+            <dt>Ubicación</dt>
+            <dd>San Pedro de Macorís, República Dominicana</dd>
+          </div>
+          <div class="dato">
+            <dt>Formación</dt>
+            <dd>Tecnólogo en Desarrollo de Software en el Instituto Tecnológico de las Américas (ITLA)</dd>
+          </div>
+          <div class="dato">
+            <dt>Enfoque</dt>
+            <dd>C# · .NET · TypeScript · SQL · Testing y CI</dd>
+          </div>
+          <div class="dato">
+            <dt>Busco</dt>
+            <dd>Pasantía o empleo en desarrollo de software (web y backend), QA y análisis de datos</dd>
+          </div>
+        </dl>
+
+      </div>
+    </section>
+
+    <section id="stack" class="revelar">
+      <h2>Stack tecnológico</h2>
+
+      <div class="stack-grid">
+
+        <div class="stack-categoria">
+          <h3>Lenguajes</h3>
+          <ul>
+            <li>C#</li>
+            <li>Java</li>
+            <li>TypeScript</li>
+            <li>JavaScript</li>
+            <li>SQL</li>
+            <li>Python</li>
+            <li>C++ (básico)</li>
+            <li>HTML y CSS</li>
+          </ul>
+        </div>
+
+        <div class="stack-categoria">
+          <h3>Backend</h3>
+          <ul>
+            <li>.NET</li>
+            <li>ASP.NET MVC</li>
+            <li>Node.js y Express</li>
+            <li>Prisma ORM</li>
+            <li>APIs REST con JWT</li>
+          </ul>
+        </div>
+
+        <div class="stack-categoria">
+          <h3>Frontend</h3>
+          <ul>
+            <li>React</li>
+            <li>Vite</li>
+            <li>Tailwind CSS</li>
+          </ul>
+        </div>
+
+        <div class="stack-categoria">
+          <h3>Apps de escritorio</h3>
+          <ul>
+            <li>Java Swing</li>
+            <li>JavaFX</li>
+          </ul>
+        </div>
+
+        <div class="stack-categoria">
+          <h3>Bases de datos</h3>
+          <ul>
+            <li>SQL Server</li>
+            <li>PostgreSQL</li>
+            <li>Oracle</li>
+          </ul>
+        </div>
+
+        <div class="stack-categoria">
+        <h3>Control de versiones y CI</h3>
+        <ul>
+            <li>Git y GitHub</li>
+            <li>GitHub Actions</li>
+        </ul>
+        </div>
+
+        <div class="stack-categoria">
+        <h3>Despliegue</h3>
+        <ul>
+            <li>Vercel</li>
+            <li>Render</li>
+            <li>GitHub Pages</li>
+        </ul>
+        </div>
+
+        <div class="stack-categoria">
+        <h3>Pruebas</h3>
+        <ul>
+            <li>Vitest</li>
+            <li>Supertest</li>
+        </ul>
+        </div>
+
+        <div class="stack-categoria">
+          <h3>Aprendiendo</h3>
+          <ul>
+            <li>Docker</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="revelar">
+      <h2>Proyectos destacados</h2>
+
+      <div class="proyectos-grid">
+
+        <!-- PROYECTO: Balanza -->
+        <article class="proyecto">
+            <div class="carrusel" aria-roledescription="carrusel" aria-label="Capturas de Balanza">
+                <div class="carrusel-pista">
+                    <img src="assets/balanza-inicio.jpg" alt="Balanza: pantalla de inicio" width="1200" height="750" loading="lazy">
+                    <img src="assets/balanza-lista.jpg" alt="Balanza: lista de transacciones" width="1200" height="750" loading="lazy">
+                    <img src="assets/balanza-dashboard.jpg" alt="Balanza: dashboard con gráficos" width="1200" height="750" loading="lazy">
+                    <img src="assets/balanza-presupuestos.jpg" alt="Balanza: presupuestos mensuales" width="1200" height="750" loading="lazy">
+                </div>
+
+                <button class="carrusel-btn anterior" type="button" aria-label="Captura anterior">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <button class="carrusel-btn siguiente" type="button" aria-label="Captura siguiente">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+
+                <div class="carrusel-puntos"></div>
+                </div>
+          <h3>Balanza</h3>
+          <p>
+            Gestor de gastos personales fullstack: cuentas de usuario,
+            transacciones en DOP y USD, presupuestos mensuales y dashboard
+            con gráficos. Incluye pruebas automatizadas e integración continua.
+          </p>
+          <ul class="etiquetas">
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>PostgreSQL</li>
+            <li>Prisma</li>
+            <li>GitHub Actions</li>
+          </ul>
+          <div class="enlaces">
+            <a href="https://balanza-lime.vercel.app" target="_blank" rel="noopener">Ver demo</a>
+            <a href="https://github.com/johanbonifacio15/Balanza" target="_blank" rel="noopener">Ver código</a>
+          </div>
+        </article>
+
+        <!-- PROYECTO: Dashboard-Clima -->
+        <article class="proyecto">
+         <img class="captura" src="assets/clima.jpg" alt="Dashboard-Clima: gráficos del clima" width="1200" height="750" loading="lazy">
+          <h3>Dashboard-Clima</h3>
+          <p>Dashboard del clima con gráficos, consumiendo datos en tiempo real de una API pública.</p>
+          <ul class="etiquetas">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Chart.js</li>
+            <li>Open-Meteo API</li>
+          </ul>
+          <div class="enlaces">
+            <a href="https://johanbonifacio15.github.io/Dashboard-Clima/" target="_blank" rel="noopener">Ver demo</a>
+            <a href="https://github.com/johanbonifacio15/Dashboard-Clima" target="_blank" rel="noopener">Ver código</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="formacion" class="revelar">
+      <h2>Formación</h2>
+
+      <article class="formacion-item">
+        <h3>Tecnólogo en Desarrollo de Software</h3>
+        <p>ITLA · Instituto Tecnológico de Las Américas</p>
+      </article>
+    </section>
+
+    <section id="contacto" class="revelar">
+        <h2>Contacto</h2>
+        <p class="contacto-texto">¿Tienes una oportunidad de pasantía o quieres hablar de un proyecto? Escríbeme.</p>
+
+        <a class="boton-contacto" href="mailto:johanalbertobonifacioreyes@gmail.com">Escríbeme</a>
+
+        <ul class="contacto-lista">
+            <li>
+            <a class="contacto-tarjeta" href="https://github.com/johanbonifacio15" target="_blank" rel="noopener">
+                <span class="contacto-icono">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+                </span>
+                <span class="contacto-info">
+                <span class="contacto-etiqueta">GitHub</span>
+                <span class="contacto-valor">johanbonifacio15</span>
+                </span>
+            </a>
+            </li>
+            <li>
+            <a class="contacto-tarjeta" href="https://www.linkedin.com/in/johan-alberto-bonifacio-reyes-41218a27b/" target="_blank" rel="noopener">
+                <span class="contacto-icono">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                    <rect x="2" y="9" width="4" height="12"/>
+                    <circle cx="4" cy="4" r="2"/>
+                </svg>
+                </span>
+                <span class="contacto-info">
+                <span class="contacto-etiqueta">LinkedIn</span>
+                <span class="contacto-valor">Johan Bonifacio</span>
+                </span>
+            </a>
+            </li>
+        </ul>
+        </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Johan</p>
+  </footer>
+
+  <button class="subir" id="boton-subir" type="button" aria-label="Volver arriba">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+</body>
+</html>
