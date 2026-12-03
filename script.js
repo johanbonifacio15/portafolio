@@ -140,6 +140,17 @@ function iniciarCarruseles() {
   });
 }
 
+// Para la opcion de reduced motion
+function iniciarVideos() {
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  document.querySelectorAll("video[autoplay]").forEach((video) => {
+    video.removeAttribute("autoplay");
+    video.pause();
+    video.setAttribute("controls", "");
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   iniciarTema();
   iniciarEscritura();

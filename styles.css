@@ -599,16 +599,16 @@ footer p {
   top: 50%;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
+  width: 32px;
+  height: 32px;
   color: var(--color-texto);
   background-color: var(--color-fondo);
   border: 1px solid var(--color-borde);
   border-radius: 50%;
   cursor: pointer;
-  opacity: 0.9;
+  opacity: 0;
   transform: translateY(-50%);
-  transition: color var(--transicion), border-color var(--transicion);
+  transition: opacity var(--transicion), color var(--transicion), border-color var(--transicion);
 }
 
 .js .carrusel-btn {
@@ -623,6 +623,17 @@ footer p {
 .carrusel-btn:focus-visible {
   outline: 2px solid var(--color-acento);
   outline-offset: 3px;
+}
+
+.carrusel:hover .carrusel-btn,
+.carrusel-btn:focus-visible {
+  opacity: 0.95;
+}
+
+@media (hover: none) {
+  .js .carrusel-btn {
+    display: none;
+  }
 }
 
 .carrusel-btn.anterior {
